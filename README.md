@@ -108,4 +108,4 @@ The [MIT License](LICENSE) covers the verification code. Feng's certificate is d
 | Result | Construction and bound | Verification by UMC |
 |---|---|---|
 | [Feng2026b](https://github.com/teorth/optimizationproblems/pull/565) | Kairui Feng | [Exact result and reproduction](#result) |
-| [Sam2026i](https://github.com/teorth/optimizationproblems/pull/598) | J. P. Samar | [Exact result and reproduction](sam2026i/) |
+| [Samar's upper bound 0.380855628332932095 (N = 4,816,896), submitted in #598](https://github.com/teorth/optimizationproblems/pull/598) | J. P. Samar | [Exact result and reproduction](https://github.com/pinfloyd/erdos-1b-replay/tree/main/samar-n4816896) |

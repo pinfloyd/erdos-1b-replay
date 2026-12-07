@@ -1,6 +1,6 @@
 Verified with UMC, an AI-output verification system developed by pinfloyd.
 
-# Sam2026i · Erdős minimum overlap, problem 1b
+# Samar's upper bound 0.380855628332932095 (N = 4,816,896), submitted in #598
 
 **UMC independently verified the upper bound of 0.380855628332932095** from the [published witness](https://github.com/jsamar/erdos-min-overlap-record/tree/bea27a9f083fc47f58fa43426f418f5a78dbed85/c1b_4816896). J. P. Samar is the author of the construction and the bound in [submission #598](https://github.com/teorth/optimizationproblems/pull/598). pinfloyd owns and operates UMC.
 
@@ -34,7 +34,7 @@ Between consecutive grid shifts the overlap varies linearly. At either outer end
 
 ## Reproduce the result
 
-Use 64-bit CPython 3.11 or later. The two verifiers use only the standard library. Run the commands from the `sam2026i` directory. The [checksums](SHA256SUMS.txt) cover the two programs, the header and this README.
+Use 64-bit CPython 3.11 or later. The two verifiers use only the standard library. Run the commands from the `samar-n4816896` directory. The [checksums](SHA256SUMS.txt) cover the two programs, the header and this README.
 
 1. Download [Samar's gzip file](https://raw.githubusercontent.com/jsamar/erdos-min-overlap-record/bea27a9f083fc47f58fa43426f418f5a78dbed85/c1b_4816896/heights_4816896_D1e18_u64.bin.gz) from commit `bea27a9f083fc47f58fa43426f418f5a78dbed85`. Save it beside the programs, still compressed. The witness is distributed separately by Samar.
 2. Check the byte counts and SHA-256 values. Stop if any value differs.
