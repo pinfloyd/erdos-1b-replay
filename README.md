@@ -1,6 +1,8 @@
+Verified with UMC, an AI-output verification system developed by pinfloyd.
+
 # Independent verification of Feng2026b for the Erdős minimum overlap problem
 
-Kairui Feng's construction gives **C(1b) < 0.380855629031502489**. We independently recomputed the maximum overlap from Feng's published data. The construction and the bound are due to Feng.
+Kairui Feng's construction gives **C(1b) < 0.380855629031502489**. UMC independently recomputed the maximum overlap from Feng's published data. pinfloyd owns and operates UMC. The construction and the bound are due to Feng.
 
 See [problem 1b in Terence Tao's registry](https://teorth.github.io/optimizationproblems/constants/1b.html) and [submission #565](https://github.com/teorth/optimizationproblems/pull/565).
 
@@ -84,7 +86,9 @@ Multi-stage testing included exhaustive comparisons on small inputs. The final t
 
 ## AI assistance and human verification
 
-OpenAI Codex agents wrote both programs under human supervision. An independent AI auditor reviewed the mathematical argument and the recorded numerical result. That review did not include a separate full recomputation by the auditor.
+Both programs were produced and checked inside UMC. AI coding agents (OpenAI Codex) were used as executors within the system. No program was used until it passed the system's checks: a multi-stage test suite, rejection of 15 deliberately incorrect programs, and a withheld full-size control with a different answer. An independent AI auditor reviewed the procedure. pinfloyd ran the final verification personally.
+
+The independent AI auditor also reviewed the mathematical argument and the recorded numerical result. The auditor did not repeat the full computation.
 
 **Final human run by pinfloyd: MATCH.** Both programs exited with code 0 on 64-bit Python 3.13.15. The run finished on 2026-12-06 at 20:19:54 UTC. The certificate SHA-256 matched the value above.
 
@@ -98,3 +102,10 @@ verify_b.py (12.10 s)
 ## License
 
 The [MIT License](LICENSE) covers the verification code. Feng's certificate is distributed separately by its author.
+
+## Verifications by UMC
+
+| Result | Construction and bound | Verification by UMC |
+|---|---|---|
+| [Feng2026b](https://github.com/teorth/optimizationproblems/pull/565) | Kairui Feng | [Exact result and reproduction](#result) |
+| [Sam2026i](https://github.com/teorth/optimizationproblems/pull/598) | J. P. Samar | [Exact result and reproduction](sam2026i/) |
